@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./Assets/CSS/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="./Assets/CSS/style.css ">
+</head>
+
+<body>
+
+
+    <header class="header">
+
+
+        <div class="top-bar py-2 border-bottom">
+            <div class="container d-flex justify-content-between align-items-center">
+
+
+                <div class="top-text gap-4">
+                    Summer sale discount off 60% on all of your orders!
+                </div>
+
+
+                <div class="d-flex align-items-center gap-4">
+
+
+                    <div class="dropdown">
+                        <a class="dropdown-toggle d-flex align-items-center gap-1 text-decoration-none" href="#"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="https://flagcdn.com/16x12/gb.png" alt="">
+                            EN
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">EN</a></li>
+                            <li><a class="dropdown-item" href="#">USA</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="dropdown">
+                        <a class="dropdown-toggle text-decoration-none" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            USD
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">USD</a></li>
+                            <li><a class="dropdown-item" href="#">EUR</a></li>
+                            <li><a class="dropdown-item" href="#">GBP</a></li>
+                            <li><a class="dropdown-item" href="#">INR</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <nav class="navbar header-nav header-white navbar-expand-xl py-3">
+            <div class="container d-flex justify-content-between align-items-center color">
+
+
+                <a class="navbar-brand" href="./index.html">
+                    <h2 class="m-0">Claudia</h2>
+                </a>
+
+
+                <div class="collapse navbar-collapse justify-content-center" id="navContent">
+                    <ul class="navbar-nav mx-auto gap-xl-4 gap-2">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Home</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Interior Design</a></li>
+                                <li><a class="dropdown-item" href="#">Kid's Collection</a></li>
+                                <li><a class="dropdown-item" href="#">Iphone</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Blog</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Single Blog</a></li>
+                                <li><a class="dropdown-item" href="#">Load More</a></li>
+                                <li><a class="dropdown-item" href="#">One Column</a></li>
+                                <li><a class="dropdown-item" href="#">Two Column</a></li>
+                                <li><a class="dropdown-item" href="#">Three Column</a></li>
+                                <li><a class="dropdown-item" href="#">Three Column Sidebar</a></li>
+                                <li><a class="dropdown-item" href="#">Four Column</a></li>
+                                <li><a class="dropdown-item" href="#">Six Column</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Pages</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="#">Faq's</a></li>
+                                <li><a class="dropdown-item" href="#">Team</a></li>
+                                <li><a class="dropdown-item" href="#">Cart</a></li>
+                                <li><a class="dropdown-item" href="#">Checkout</a></li>
+                                <li><a class="dropdown-item" href="#">Shop</a></li>
+                                <li><a class="dropdown-item" href="#">Product Detail</a></li>
+                                <li><a class="dropdown-item" href="#">404</a></li>
+                                <li><a class="dropdown-item" href="#">Coming Soon</a></li>
+                                <li><a class="dropdown-item" href="#">Login</a></li>
+                                <li><a class="dropdown-item" href="#">Join Now</a></li>
+                                <li><a class="dropdown-item" href="#">Term of Use</a></li>
+                                <li><a class="dropdown-item" href="#">Privacy Policy</a></li>
+                                <li><a class="dropdown-item" href="#">Cookie Policy</a></li>
+                                <li><a class="dropdown-item" href="#">Thank You</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="header-icons d-none d-xl-flex align-items-center gap-4">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <button class="btn position-relative">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                            id="count">
+                            0
+                        </span>
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+
+                <button class="btn d-xl-none d-block" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasScrolling">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+        </nav>
+
+
+        <div class="offcanvas offcanvas-start" id="offcanvasScrolling">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">
+                    <img src="./assets/images/logo-light.png" alt="">
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="navbar-nav gap-3">
+                    <li>Features</li>
+                    <li>Pricing</li>
+                    <li>Insights</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                    <li>More</li>
+                </ul>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="container my-5 text-center cart-back">
+        <h1 class="cart-word">Cart</h1>
+        <a href="./index.html" class="hc">Home / Cart</a>
+    </div>
+
+    <section>
+        <div class="container" id="cart-container">
+
+        </div>
+
+        <div class="container pb-5">
+            <button class="btn btn-danger" id="clear">Clear Cart</button>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="container py-5">
+            <div class="row gy-4">
+
+                <!-- Brand -->
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="footer-logo">Claudia</h3>
+                    <p class="footer-text">
+                        Duis aute irure dolor in reprehenderit in voluptate velit
+                        cillum dolore eu fugiat nulla pariatur occaecat cupidatat
+                        proident, sunt in culpa officia deserunt mollit.
+                    </p>
+
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Navigation</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of use</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Cookie policy</a></li>
+                        <li><a href="#">Latest Posts</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +1235 211 5236</li>
+                        <li><i class="fas fa-envelope"></i> hello@claudia.com</li>
+                        <li><i class="fas fa-location-dot"></i> 121 King Street Melbourne,<br>3000, Australia</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./Assets/JS/cart.js"></script>
+
+    <script>
+        var swiper = new Swiper(".myProductSlider", {
+            slidesPerView: 4,
+            spaceBetween: 30,
+            loop: true,
+            speed: 3000,
+            autoplay: {
+                delay: 0,
+                disableOnInteraction: false,
+            },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 2 },
+                992: { slidesPerView: 4 }
+            }
+        });
+    </script>
+
+</body>
+
+</html>
