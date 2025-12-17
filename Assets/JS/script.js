@@ -42,7 +42,7 @@ let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
 const productRow = document.getElementById("productRow");
 
-function addToCart(productID){
+function addToCart(productID) {
     const product = products.find((pro) => {
         return pro.id === productID;
     })
@@ -54,7 +54,7 @@ function addToCart(productID){
     updateCartCount();
 }
 
-function updateCartCount(){
+function updateCartCount() {
     cartCount.innerHTML = cart.length;
 }
 

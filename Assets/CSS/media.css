@@ -1,0 +1,53 @@
+@media (max-width: 992px) {
+    .hero-overlay {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 480px;
+        height: 480px;
+        padding: 70px 50px;
+    }
+
+    .sub-heading {
+        font-size: 22px;
+    }
+
+    .main-heading {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-overlay {
+        width: 450px;
+        height: 450px;
+        padding: 55px 40px;
+    }
+
+    .main-heading {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-img {
+        height: 70vh;
+    }
+
+    .hero-overlay {
+        width: 300px;
+        height: 300px;
+        padding: 40px 25px;
+    }
+
+    .sub-heading {
+        font-size: 12px;
+    }
+
+    .main-heading {
+        font-size: 20px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+    }
+}

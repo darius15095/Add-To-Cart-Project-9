@@ -9,14 +9,15 @@
     <link rel="stylesheet" href="./Assets/CSS/bootstrap.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="./Assets/CSS/media.css">
     <link rel="stylesheet" href="./Assets/CSS/style.css">
+    <link rel="stylesheet" href="./Assets/CSS/media.css">
 
 </head>
 
 <body>
 
     <header class="header">
+        <div id="top"></div>
 
 
         <div class="top-bar py-2 border-bottom">
@@ -146,8 +147,7 @@
             </div>
         </nav>
 
-
-        <div class="offcanvas offcanvas-start" id="offcanvasScrolling">
+        <div class="offcanvas offcanvas-start" id="offcanvasScrolling" tabindex="-1">
             <div class="offcanvas-header">
                 <h5 class="offcanvas-title">
                     <img src="./assets/images/logo-light.png" alt="">
@@ -156,22 +156,37 @@
             </div>
 
             <div class="offcanvas-body">
-                <ul class="navbar-nav gap-3">
-                    <li>Features</li>
-                    <li>Pricing</li>
-                    <li>Insights</li>
-                    <li>About</li>
-                    <li>Contact</li>
-                    <li>More</li>
+                <ul class="navbar-nav ">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
                 </ul>
+                <br>
+                <div class="mb-4 cart-off">
+                    <a href="./cart.html"><i class="fa-solid fa-cart-shopping fs-4"></i></a>
+                </div>
             </div>
         </div>
+
 
     </header>
 
     <main>
 
         <section class="py-1">
+
             <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
 
                 <div class="carousel-indicators">
@@ -245,7 +260,6 @@
             <div class="container py-5">
                 <div class="row gy-4">
 
-                    <!-- Brand -->
                     <div class="col-lg-4 col-md-6">
                         <h3 class="footer-logo">Claudia</h3>
                         <p class="footer-text">
@@ -261,19 +275,17 @@
                         </div>
                     </div>
 
-                    <!-- Navigation -->
                     <div class="col-lg-2 col-md-6">
                         <h5 class="footer-title">Navigation</h5>
                         <ul class="footer-links">
                             <li><a href="#">Home</a></li>
-                            <li><a href="#">Shop</a></li>
                             <li><a href="#">About</a></li>
                             <li><a href="#">Blog</a></li>
+                            <li><a href="#">Pages</a></li>
                             <li><a href="#">Contact</a></li>
                         </ul>
                     </div>
 
-                    <!-- Support -->
                     <div class="col-lg-3 col-md-6">
                         <h5 class="footer-title">Support</h5>
                         <ul class="footer-links">
@@ -285,7 +297,6 @@
                         </ul>
                     </div>
 
-                    <!-- Contact -->
                     <div class="col-lg-3 col-md-6">
                         <h5 class="footer-title">Contact Us</h5>
                         <ul class="footer-contact">
@@ -299,9 +310,9 @@
             </div>
         </footer>
 
-        <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <a href="#top" class="scroll-top">
             <i class="fas fa-arrow-up"></i>
-        </button>
+        </a>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

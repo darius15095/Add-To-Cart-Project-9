@@ -44,8 +44,12 @@
     color: #c48b6e !important;
 }
 
+.carousel-item {
+    position: relative;
+}
+
 .hero-img {
-    height: 100vh;
+    height: 95vh;
     object-fit: cover;
 }
 
@@ -61,24 +65,26 @@
     padding: 100px 70px;
     color: white;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
+
 
 .sub-heading {
     letter-spacing: 2px;
     font-size: 16px;
-    margin-bottom: 10px;
 }
 
 .main-heading {
     font-size: 86px;
     font-weight: 700;
-    line-height: 1.1;
-    margin-bottom: 20px;
+    line-height: 0.95;
 }
 
 .hero-text {
     font-size: 22px;
-    margin-bottom: 25px;
 }
 
 .hero-btn {
@@ -88,12 +94,6 @@
     color: #fff;
     font-weight: 600;
     text-decoration: none;
-    font-size: 16px;
-}
-
-.hero-btn:hover {
-    background: #c57a58;
-    color: white;
 }
 
 .card-section {
@@ -124,8 +124,27 @@
 .hc {
     color: #c57a58;
     font-size: 18px;
-    word-spacing: 5px;
     text-decoration: none;
+}
+
+.hc:hover {
+    color: #000;
+}
+
+.hc-1 {
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.hc-2 {
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.spacing {
+    word-spacing: 7px;
 }
 
 .cart-back {
@@ -220,17 +239,23 @@
     margin-left: 10px;
 }
 
-/* Scroll to top */
 .scroll-top {
     position: fixed;
-    right: 20px;
     bottom: 20px;
-    background: #f2b28b;
-    border: none;
+    right: 20px;
     width: 45px;
     height: 45px;
+    background: #d98f6b;
+    color: #fff;
     border-radius: 50%;
-    color: #000;
-    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
     cursor: pointer;
+    scroll-behavior: smooth;
+}
+
+.cart-off a {
+    color: black;
 }
